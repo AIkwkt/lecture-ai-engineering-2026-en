@@ -1,4 +1,5 @@
 # Lecture 05 Answers
+![alt text](image.png)
 ## Exercises
 
 - Answering model (`[model]` shown during execution):
