@@ -29,7 +29,7 @@ server.tool()(tools.search_glossary)
 
 # TODO(Lecture 05 exercise): expose tools.get_lecture_summary too (the same form as the line above)
 # If you created make_quiz in Lecture 03, you can expose it too
-
+server.tool()(tools.get_lecture_summary)
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Glossary MCP server")
